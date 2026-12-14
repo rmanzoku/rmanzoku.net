@@ -233,6 +233,7 @@ h1 {
 
 .page h1 {
   max-width: 13ch;
+  overflow-wrap: break-word;
 }
 
 .page h2 {
